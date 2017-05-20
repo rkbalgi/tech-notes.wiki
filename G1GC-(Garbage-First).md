@@ -1,0 +1,1 @@
+A few notes about G1 Garbage Collector .
